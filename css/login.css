@@ -1,0 +1,104 @@
+.hidden {
+  display: none !important;
+}
+
+
+.auth-buttons {
+  text-align: center;
+}
+
+.auth-btn {
+  min-width: 160px;
+  padding: 12px 20px;
+  font: inherit;
+  font-weight: 700;
+  color: #03143a;
+  background: linear-gradient(to bottom, #b6f5c0, #3fb85a);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background: linear-gradient(to bottom, #c9f9d1, #4fcb6b);
+}
+
+
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.65);
+  z-index: 1000;
+}
+
+.modal-content {
+  position: relative;
+  width: calc(100% - 32px);
+}
+
+.modal-content h2 {
+  margin: 0 0 20px;
+  text-align: center;
+}
+
+.modal-content .form-group {
+  font-size: 1rem;
+}
+
+.form-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.error {
+  margin: 0 0 14px;
+  color: #ff9a9a;
+  font-size: 14px;
+}
+
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.form-actions button {
+  flex: 1;
+  width: auto;
+}
+
+.form-actions .btn-cancel {
+  color: #ffffff;
+  background: transparent;
+  border: 1px solid #5aa0f0;
+}
+
+.form-actions .btn-cancel:hover {
+  background: rgba(90, 160, 240, 0.25);
+}
+
+
+.register-form .modal-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  width: auto;
+  padding: 0;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1;
+  color: #a9c6f5;
+  background: none;
+}
+
+.register-form .modal-close:hover {
+  color: #ffffff;
+  background: none;
+}

@@ -179,3 +179,23 @@ strong {
 .nav-item a:hover {
   text-decoration: underline;
 }
+
+.modal,
+.modal div,
+.modal span {
+  font-size: 1rem;
+}
+
+.modal-content h2 {
+  font-size: 1.3rem;
+}
+
+
+.modal,
+.modal * {
+  text-shadow: none;
+}
+
+.register-form {
+  background: rgba(3, 20, 58, 0.95);
+}

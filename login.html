@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Реєстрація</title>
+    <title>Вхід на сайт</title>
 
     <link rel="shortcut icon" href="./favicon_io/favicon.ico" type="image/x-icon">
 
-    <!-- Google Fonts: Roboto -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -15,6 +14,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
     <link rel="stylesheet" href="./css/main.css">
     <link rel="stylesheet" href="./css/register.css">
+    <link rel="stylesheet" href="./css/login.css">
 </head>
 <body class="body">
     <nav class="navbar">
@@ -28,58 +28,46 @@
     </nav>
 
     <header>
-        <h1>Реєстрація</h1>
+        <h1>Вхід на сайт</h1>
     </header>
 
     <main class="main">
-        <form class="register-form">
-          <form
-          action="/register" method="POST" id="registerForm" class="register-form">
-            <div class="form-group">
-                <label for="lastname">І'мя:</label>
-                <input type="text" id="lastname" name="lastname" required>
-            </div>
-
-            <div class="form-group">
-                <label for="firstname">Прізвище:</label>
-                <input type="text" id="firstname" name="firstname" required>
-            </div>
-
-            <div class="form-group">
-                <label for="email">Електронна адреса:</label>
-                <input type="email" id="email" name="email" required>
-            </div>
-
-            <div class="form-group">
-                <label for="password">Пароль:</label>
-                <input type="password" id="password" name="password" required>
-            </div>
-
-            <div class="form-group">
-                <label for="confirm-password">Підтвердження паролю:</label>
-                <input type="password" id="confirm-password" name="confirm-password" required>
-            </div>
-
-            <div class="form-group">
-                <label for="phonenumber">Номер телефону:</label>
-                <input type="tel" id="phonenumber" name="phonenumber" required>
-            </div>
-
-            <div class="form-group">
-                <span class="group-title">Стать:</span>
-                <div class="radio-row">
-                    <label for="female">
-                        <input type="radio" id="female" name="gender" value="female"> Чоловік
-                    </label>
-                    <label for="male">
-                        <input type="radio" id="male" name="gender" value="male"> Жінка
-                    </label>
-                </div>
-            </div>
-
-            <button type="submit">Реєстрація</button>
-        </form>
+        <p id="status">Перевірка авторизації...</p>
+        <p class="auth-buttons">
+            <button type="button" id="open-login" class="auth-btn hidden">Увійти</button>
+            <button type="button" id="logout" class="auth-btn hidden">Вийти</button>
+        </p>
     </main>
+
+    <div class="modal hidden" id="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+        <div class="modal-content register-form">
+            <button type="button" class="modal-close" id="close-modal" aria-label="Закрити">&times;</button>
+            <h2 id="login-title">Вхід на сайт</h2>
+
+            <form id="login-form" novalidate>
+                <div class="form-group">
+                    <label for="login">Логін або email:</label>
+                    <input type="text" id="login" name="login" placeholder="Введіть логін" autocomplete="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль:</label>
+                    <input type="password" id="password" name="password" placeholder="Введіть пароль" autocomplete="current-password" required>
+                </div>
+
+                <label class="form-check" for="remember">
+                    <input type="checkbox" id="remember" name="remember"> Запам'ятати мене
+                </label>
+
+                <p class="error hidden" id="error"></p>
+
+                <div class="form-actions">
+                    <button type="submit">Увійти</button>
+                    <button type="button" class="btn-cancel" id="cancel">Відмінити</button>
+                </div>
+            </form>
+        </div>
+    </div>
 
     <footer>
         <section class="footer-links">
@@ -93,7 +81,6 @@
                     <li><a href="#">Careers</a></li>
                 </ul>
             </div>
-
             <div class="footer-links-item">
                 <h2>Resources</h2>
                 <ul>
@@ -104,7 +91,6 @@
                     <li><a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Google Search</a></li>
                 </ul>
             </div>
-
             <div class="footer-links-item">
                 <h2>Contact</h2>
                 <ul>
@@ -135,5 +121,7 @@
             </ul>
         </section>
     </footer>
+
+    <script type="module" src="./js/login.js"></script>
 </body>
 </html>
