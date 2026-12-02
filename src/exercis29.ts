@@ -35,7 +35,7 @@ console.log(first([]));                         // null
 console.log(first([3, 2]));                     // 3
 console.log(first(['code-basics', 'hexlet']));  // code-basics
 
-// 4
+// 4 
 function getProperty<T, K extends keyof T>(obj: T, key: K): T[K] {
   return obj[key];
 }
