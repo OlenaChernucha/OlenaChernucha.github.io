@@ -1,0 +1,12 @@
+<div class="developer-card">
+  <img [src]="avatarUrl" [alt]="'Аватар ' + username" width="80" height="80" />
+
+  <h2>{{ username }}</h2>
+  <p><strong>Роль:</strong> {{ role }}</p>
+  <p><strong>Кількість навичок:</strong> {{ skillsCount }}</p>
+  <p><strong>Кількість навичок × 2:</strong> {{ skillsCount * 2 }}</p>
+
+  <button type="button" [disabled]="!isOnline">
+    Надіслати повідомлення
+  </button>
+</div>
