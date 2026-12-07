@@ -6,6 +6,8 @@ import { DeveloperCard } from './developer-card/developer-card';
 import { DetailsToggle } from './details-toggle/details-toggle';
 import { OrderTracker } from './order-tracker/order-tracker';
 import { CustomCounter } from './custom-counter/custom-counter';
+import { Highlight } from './highlight';
+import { DigitsOnly } from './digits-only';
 
 @Component({
   imports: [
@@ -16,6 +18,8 @@ import { CustomCounter } from './custom-counter/custom-counter';
     DetailsToggle,
     OrderTracker,
     CustomCounter,
+    Highlight,
+    DigitsOnly,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
@@ -23,8 +27,6 @@ import { CustomCounter } from './custom-counter/custom-counter';
 })
 export class App {
   protected readonly title = signal('my-first-app');
-
   parentCount = signal(10);
-
   simpleCount = 5;
 }

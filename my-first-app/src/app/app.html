@@ -17,12 +17,20 @@
   <app-custom-counter [(count)]="simpleCount"></app-custom-counter>
 </section>
 
+<section class="directives-demo">
+  <h3>Перевірка директив</h3>
+
+  <p appHighlight>Наведіть курсор сюди — фон стане жовтим (за замовчуванням).</p>
+  <p [appHighlight]="'lightblue'">Наведіть курсор сюди — фон стане світло-блакитним.</p>
+
+  <label for="phone-digits">Введіть лише цифри:</label>
+  <input id="phone-digits" type="text" appDigitsOnly placeholder="Наприклад, 12345" />
+</section>
+
 <app-user-profile></app-user-profile>
 <app-developer-card></app-developer-card>
 <app-details-toggle />
 <app-order-tracker />
-<app-about />
-<app-contacts />
 
 
 <router-outlet />
