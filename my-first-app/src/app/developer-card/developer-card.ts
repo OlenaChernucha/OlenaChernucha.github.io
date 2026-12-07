@@ -10,6 +10,10 @@ export class DeveloperCard {
   username = 'Олексій';
   role = 'Frontend Developer';
   avatarUrl = 'https://angular.dev';
+  isLoggedIn = true;
   isOnline = true;
-  skillsCount = 5;
+
+  toggleLogin(): void {
+    this.isLoggedIn = !this.isLoggedIn;
+  }
 }
