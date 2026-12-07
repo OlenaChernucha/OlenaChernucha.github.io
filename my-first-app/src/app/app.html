@@ -7,7 +7,15 @@
 <!-- * * * * * * * to get started with your project! * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
+<section class="parent-demo">
+  <h3>Батьківський компонент (значення сигналу: {{ parentCount() }})</h3>
+  <!-- Двостороннє зв'язування з сигналом -->
+  <app-custom-counter [(count)]="parentCount"></app-custom-counter>
 
+  <h3>Батьківський компонент (звичайна змінна: {{ simpleCount }})</h3>
+  <!-- Двостороннє зв'язування зі звичайною змінною -->
+  <app-custom-counter [(count)]="simpleCount"></app-custom-counter>
+</section>
 
 <app-user-profile></app-user-profile>
 <app-developer-card></app-developer-card>
