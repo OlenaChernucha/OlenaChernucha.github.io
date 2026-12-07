@@ -1,0 +1,51 @@
+.page-card {
+  margin: 16px 0;
+  padding: 20px;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 480px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+input,
+textarea {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.error {
+  color: #dc2626;
+}
+
+.success {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.submit-btn {
+  width: fit-content;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #0f172a;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

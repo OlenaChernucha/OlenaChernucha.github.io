@@ -1,0 +1,31 @@
+.map-wrapper {
+  margin-top: 12px;
+}
+
+.map-btn {
+  padding: 8px 16px;
+  border: 1px solid #1976d2;
+  border-radius: 6px;
+  background-color: #1976d2;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.map-btn:hover {
+  background-color: #1565c0;
+}
+
+.map-box {
+  margin-top: 10px;
+  padding: 12px;
+  border: 1px dashed #94a3b8;
+  border-radius: 6px;
+  background-color: #f8fafc;
+}
+
+.coords {
+  margin-top: 4px;
+  font-size: 0.875rem;
+  color: #475569;
+}

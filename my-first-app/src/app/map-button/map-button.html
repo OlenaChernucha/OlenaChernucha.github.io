@@ -1,0 +1,12 @@
+<div class="map-wrapper">
+  <button type="button" class="map-btn" (click)="toggleMap()">
+    {{ showMap() ? 'Сховати мапу' : 'Показати місцезнаходження на мапі' }}
+  </button>
+
+  @if (showMap()) {
+    <div class="map-box">
+      <p><strong>Офіс компанії:</strong> центр міста, вул. Центральна, 10</p>
+      <p class="coords">Координати: 49.1951° N, 16.6068° E</p>
+    </div>
+  }
+</div>

@@ -2,9 +2,14 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { UserProfile } from './user-profile/user-profile';
 import { DeveloperCard } from './developer-card/developer-card';
+import { DetailsToggle } from './details-toggle/details-toggle';
+import { OrderTracker } from './order-tracker/order-tracker';
+import { About } from './about/about';
+import { Contacts } from './contacts/contacts';
+
 
 @Component({
-  imports: [RouterOutlet, UserProfile, DeveloperCard],
+  imports: [RouterOutlet, UserProfile, DeveloperCard, DetailsToggle, OrderTracker, About, Contacts],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

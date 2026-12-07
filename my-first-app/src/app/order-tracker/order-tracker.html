@@ -1,0 +1,35 @@
+<section class="tracker-card">
+  <h3>Статус замовлення</h3>
+
+  <div class="controls">
+    @for (item of statuses; track item.value) {
+      <button
+        type="button"
+        class="status-btn"
+        [class.active]="orderStatus === item.value"
+        (click)="setStatus(item.value)"
+      >
+        {{ item.label }}
+      </button>
+    }
+  </div>
+
+  <div class="status-banner">
+    <span class="indicator" [class]="'indicator ' + orderStatus"></span>
+
+    @switch (orderStatus) {
+      @case ('pending') {
+        <span>Очікує підтвердження — перевіряємо деталі замовлення.</span>
+      }
+      @case ('shipping') {
+        <span>В дорозі — посилка вже передана службі доставки.</span>
+      }
+      @case ('delivered') {
+        <span>Доставлено — замовлення успішно отримано.</span>
+      }
+      @case ('cancelled') {
+        <span>Скасовано — оформлення замовлення зупинено.</span>
+      }
+    }
+  </div>
+</section>

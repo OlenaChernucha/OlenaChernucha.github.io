@@ -1,0 +1,14 @@
+<section class="details-box">
+  <button type="button" class="toggle-btn" (click)="toggleDetails()">
+    {{ showDetails ? 'Приховати деталі' : 'Показати деталі' }}
+  </button>
+
+  @if (showDetails) {
+    <div class="details-content">
+      <p>
+        Додаткові деталі про завдання: тут відображається прихований текст, який з'являється
+        після натискання кнопки.
+      </p>
+    </div>
+  }
+</section>

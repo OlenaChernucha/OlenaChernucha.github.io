@@ -1,0 +1,10 @@
+.page-card {
+  margin: 16px 0;
+  padding: 20px;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+}
+
+h2 {
+  margin-top: 0;
+}

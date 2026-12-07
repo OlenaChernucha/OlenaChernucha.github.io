@@ -1,0 +1,76 @@
+<section class="page-card">
+  <h2>Контакти</h2>
+
+  <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" class="contact-form" novalidate>
+    <div class="field">
+      <label for="name">Ім'я *</label>
+      <input
+        id="name"
+        name="name"
+        type="text"
+        [(ngModel)]="model.name"
+        #nameInput="ngModel"
+        required
+      />
+      @if (nameInput.invalid && (nameInput.dirty || nameInput.touched)) {
+        <small class="error">Поле «Ім'я» є обов'язковим.</small>
+      }
+    </div>
+
+    <div class="field">
+      <label for="email">Email *</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        [(ngModel)]="model.email"
+        #emailInput="ngModel"
+        required
+        email
+      />
+      @if (emailInput.invalid && (emailInput.dirty || emailInput.touched)) {
+        <small class="error">Введіть коректний обов'язковий Email.</small>
+      }
+    </div>
+
+    <div class="field">
+      <label for="subject">Тема *</label>
+      <input
+        id="subject"
+        name="subject"
+        type="text"
+        [(ngModel)]="model.subject"
+        #subjectInput="ngModel"
+        required
+      />
+      @if (subjectInput.invalid && (subjectInput.dirty || subjectInput.touched)) {
+        <small class="error">Поле «Тема» є обов'язковим.</small>
+      }
+    </div>
+
+    <div class="field">
+      <label for="message">Повідомлення *</label>
+      <textarea
+        id="message"
+        name="message"
+        rows="4"
+        [(ngModel)]="model.message"
+        #messageInput="ngModel"
+        required
+      ></textarea>
+      @if (messageInput.invalid && (messageInput.dirty || messageInput.touched)) {
+        <small class="error">Поле «Повідомлення» є обов'язковим.</small>
+      }
+    </div>
+
+    <button type="submit" class="submit-btn" [disabled]="contactForm.invalid">
+      Надіслати повідомлення
+    </button>
+
+    @if (submitted()) {
+      <p class="success">Дякуємо! Ваше повідомлення надіслано.</p>
+    }
+  </form>
+
+  <app-map-button />
+</section>
